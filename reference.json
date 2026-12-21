@@ -1,0 +1,173 @@
+{
+  "delay": [
+    {
+      "decision": "BLOCK",
+      "ok": 100,
+      "on_time": 94,
+      "p95_ms": 240,
+      "rank": 95,
+      "samples": 100,
+      "timeouts": 0
+    },
+    {
+      "decision": "BLOCK",
+      "ok": 99,
+      "on_time": 94,
+      "p95_ms": 240,
+      "rank": 95,
+      "samples": 100,
+      "timeouts": 1
+    },
+    {
+      "decision": "BLOCK",
+      "ok": 98,
+      "on_time": 94,
+      "p95_ms": 155,
+      "rank": 94,
+      "samples": 100,
+      "timeouts": 2
+    },
+    {
+      "decision": "BLOCK",
+      "ok": 97,
+      "on_time": 94,
+      "p95_ms": 155,
+      "rank": 93,
+      "samples": 100,
+      "timeouts": 3
+    },
+    {
+      "decision": "BLOCK",
+      "ok": 96,
+      "on_time": 94,
+      "p95_ms": 155,
+      "rank": 92,
+      "samples": 100,
+      "timeouts": 4
+    },
+    {
+      "decision": "BLOCK",
+      "ok": 95,
+      "on_time": 94,
+      "p95_ms": 155,
+      "rank": 91,
+      "samples": 100,
+      "timeouts": 5
+    },
+    {
+      "decision": "BLOCK",
+      "ok": 94,
+      "on_time": 94,
+      "p95_ms": 155,
+      "rank": 90,
+      "samples": 100,
+      "timeouts": 6
+    }
+  ],
+  "inventory": {
+    "complete": 24,
+    "duplicate": 232,
+    "duplicate+unexpected": 273,
+    "unexpected": 96
+  },
+  "lab": {
+    "gpu": {
+      "G1": {
+        "decision": "PASS",
+        "gpu_pass_rows": 4,
+        "issues": [],
+        "missing": []
+      },
+      "G2": {
+        "decision": "BLOCK",
+        "gpu_pass_rows": 4,
+        "issues": [
+          "duplicate"
+        ],
+        "missing": [
+          "G3"
+        ]
+      },
+      "G3": {
+        "decision": "BLOCK",
+        "gpu_pass_rows": 4,
+        "issues": [
+          "unexpected"
+        ],
+        "missing": [
+          "G3"
+        ]
+      },
+      "G4": {
+        "decision": "HOLD",
+        "gpu_pass_rows": 3,
+        "issues": [],
+        "missing": [
+          "G3"
+        ]
+      },
+      "G5": {
+        "decision": "BLOCK",
+        "gpu_pass_rows": 3,
+        "issues": [
+          "rejected"
+        ],
+        "missing": []
+      },
+      "G6": {
+        "decision": "HOLD",
+        "gpu_pass_rows": 4,
+        "issues": [],
+        "missing": [
+          "SW0"
+        ]
+      },
+      "G7": {
+        "decision": "BLOCK",
+        "gpu_pass_rows": 4,
+        "issues": [
+          "rejected"
+        ],
+        "missing": []
+      }
+    },
+    "latency": {
+      "A1": {
+        "decision": "PASS",
+        "ok": 100,
+        "on_time": 100,
+        "p95_ms": 190,
+        "rank": 95,
+        "samples": 100,
+        "timeouts": 0
+      },
+      "A2": {
+        "decision": "PASS",
+        "ok": 100,
+        "on_time": 100,
+        "p95_ms": 195,
+        "rank": 95,
+        "samples": 100,
+        "timeouts": 0
+      },
+      "B1": {
+        "decision": "BLOCK",
+        "ok": 94,
+        "on_time": 94,
+        "p95_ms": 155,
+        "rank": 90,
+        "samples": 100,
+        "timeouts": 6
+      },
+      "B2": {
+        "decision": "BLOCK",
+        "ok": 100,
+        "on_time": 94,
+        "p95_ms": 240,
+        "rank": 95,
+        "samples": 100,
+        "timeouts": 0
+      }
+    }
+  }
+}

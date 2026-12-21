@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this companion and identify the synthetic case or sweep used."
+title: "GPU inventory and inference latency — two synthetic acceptance tests"
+type: software
+authors:
+  - name: J64
+version: "1.0.0"
+abstract: "Offline replay of two synthetic acceptance checks with an exhaustive device inventory example and a timeout sweep."
+keywords:
+  - GPU
+  - inference latency
+  - acceptance testing
+  - synthetic data
+  - confidential computing
